@@ -1,0 +1,6 @@
+kafka-python>=2.2.15
+python-dotenv>=1.0.0
+pandas>=2.2.0
+psycopg2-binary>=2.9.9
+nbconvert>=7.16.0
+ipykernel>=6.29.0
